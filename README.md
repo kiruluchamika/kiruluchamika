@@ -27,14 +27,6 @@
   <img src="https://img.shields.io/github/stars/kiruluchamika?label=STARS&style=for-the-badge&color=0891B2&logo=github" alt="Stars"/>
 </p>
 
-<p align="center">
-  <a href="https://kirulu.me/">
-    <img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=googlechrome&logoColor=22D3EE" alt="Portfolio"/>
-  </a>
-  <a href="https://www.linkedin.com/in/kirulu-hettige-b9337b33b/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-</p>
 
 ---
 
