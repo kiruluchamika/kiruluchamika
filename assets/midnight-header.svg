@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 270" role="img" aria-labelledby="title desc">
+<title id="title">Kirulu Chamika — Full-Stack Developer</title><desc id="desc">Software Engineering undergraduate. Web, mobile and distributed systems.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#070B14"/><stop offset="1" stop-color="#211345"/></linearGradient><linearGradient id="line"><stop stop-color="#22d3ee"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#a5b4fc" stroke-opacity=".08"/></pattern></defs>
+<rect width="960" height="270" rx="16" fill="url(#bg)"/><rect width="960" height="270" rx="16" fill="url(#grid)"/>
+<g fill="none" stroke="#8b5cf6" opacity=".4"><circle cx="880" cy="28" r="72"/><circle cx="880" cy="28" r="106"/><circle cx="880" cy="28" r="140"/></g>
+<g stroke="#22d3ee" opacity=".4" fill="none"><path d="M0 215h48l25-25h38"/><path d="M0 235h90l25-25h25"/><circle cx="112" cy="190" r="3"/></g>
+<g font-family="Arial,Helvetica,sans-serif" text-anchor="middle">
+<text x="480" y="42" fill="#67e8f9" font-size="14" letter-spacing="5" font-weight="bold">DESIGN · DEVELOP · DEPLOY</text>
+<text x="480" y="111" fill="#f8fafc" font-size="56" font-weight="bold">Kirulu Chamika</text>
+<text x="480" y="151" fill="#cbd5e1" font-size="23">Software Engineering Undergraduate · Full-Stack Developer</text>
+<text x="480" y="187" fill="#a5b4fc" font-size="18">Web · Mobile · Microservices · DevOps · AI Integration</text>
+<rect x="343" y="210" width="274" height="35" rx="17" fill="#0c2235" stroke="#22d3ee" stroke-opacity=".6"/>
+<circle cx="365" cy="227" r="5" fill="#22d3ee"><animate attributeName="opacity" values="1;.35;1" dur="2.5s" repeatCount="indefinite"/></circle>
+<text x="489" y="232" fill="#a5f3fc" font-family="monospace" font-size="14">BUILDING WHAT'S NEXT</text></g>
+<rect x="16" y="265" width="928" height="4" rx="2" fill="url(#line)"/></svg>
